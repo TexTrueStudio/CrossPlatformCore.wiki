@@ -9,8 +9,10 @@ repositories {
      maven { url 'https://jitpack.io' }
 }
 ```
-## Add Dependencies
+## Add Dependencies (Loom)
 
+> This dependency addition method is only available for Architectury Loom/Fabric Loom/Quilt Loom.
+> 
 > Are you looking for `${rootProject.cpc_version}`? 
 >
 > You can go to this mod [version tags](https://github.com/TexTrueStudio/CrossPlatformCore/tags) or [jitpack](https://jitpack.io/#TexTrueStudio/CrossPlatformCore).
@@ -23,7 +25,7 @@ You need to add the following to `build.gradle`.
 
 ```groovy 
 dependencies {
-     implementation 'com.github.TexTrueStudio.CrossPlatformCore:CrossPlatformCore-fabric:${project.cpc_version}'
+     modImplementation 'com.github.TexTrueStudio.CrossPlatformCore:CrossPlatformCore-fabric:${project.cpc_version}'
 }
 ```
 
@@ -31,7 +33,7 @@ dependencies {
 
 ```groovy 
 dependencies {
-     implementation 'com.github.TexTrueStudio.CrossPlatformCore:CrossPlatformCore-forge:${project.cpc_version}'
+     modImplementation 'com.github.TexTrueStudio.CrossPlatformCore:CrossPlatformCore-forge:${project.cpc_version}'
 }
 ```
 
@@ -43,7 +45,7 @@ If you are making a multi-platform mod, you need to add dependencies to the `bui
 
 ```groovy 
 dependencies {
-     implementation 'com.github.TexTrueStudio.CrossPlatformCore:CrossPlatformCore:${rootProject.cpc_version}'
+     modImplementation 'com.github.TexTrueStudio.CrossPlatformCore:CrossPlatformCore:${rootProject.cpc_version}'
 }
 ```
 
@@ -51,7 +53,7 @@ dependencies {
 
 ```groovy 
 dependencies {
-     implementation 'com.github.TexTrueStudio.CrossPlatformCore:CrossPlatformCore-fabric:${rootProject.cpc_version}'
+     modImplementation 'com.github.TexTrueStudio.CrossPlatformCore:CrossPlatformCore-fabric:${rootProject.cpc_version}'
 }
 ```
 
@@ -59,6 +61,6 @@ dependencies {
 
 ```groovy 
 dependencies {
-     implementation 'com.github.TexTrueStudio.CrossPlatformCore:CrossPlatformCore-forge:${rootProject.cpc_version}'
+     modImplementation 'com.github.TexTrueStudio.CrossPlatformCore:CrossPlatformCore-forge:${rootProject.cpc_version}'
 }
 ```
