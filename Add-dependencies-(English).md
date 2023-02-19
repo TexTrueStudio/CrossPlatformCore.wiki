@@ -11,6 +11,10 @@ repositories {
 ```
 ## Add Dependencies
 
+> Are you looking for `${rootProject.cpc_version}`? 
+>
+> You can go to this mod [version tags](https://github.com/TexTrueStudio/CrossPlatformCore/tags) or [jitpack](https://jitpack.io/#TexTrueStudio/CrossPlatformCore).
+
 ### Only Fabric/Forge
 
 #### Fabric
@@ -19,7 +23,7 @@ You need to add the following to `build.gradle`.
 
 ```groovy 
 dependencies {
-     implementation 'com.github.TexTrueStudio.CrossPlatformCore:CrossPlatformCore-fabric:${rootProject.cpc_version}'
+     implementation 'com.github.TexTrueStudio.CrossPlatformCore:CrossPlatformCore-fabric:${project.cpc_version}'
 }
 ```
 
@@ -27,17 +31,13 @@ dependencies {
 
 ```groovy 
 dependencies {
-     implementation 'com.github.TexTrueStudio.CrossPlatformCore:CrossPlatformCore-forge:${rootProject.cpc_version}'
+     implementation 'com.github.TexTrueStudio.CrossPlatformCore:CrossPlatformCore-forge:${project.cpc_version}'
 }
 ```
 
 ### Multiplatform mod
 
 If you are making a multi-platform mod, you need to add dependencies to the `build.gradle` of each `module`.
-
-> Are you looking for `${rootProject.cpc_version}`? 
->
-> You can go to this mod [version tags](https://github.com/TexTrueStudio/CrossPlatformCore/tags) or [jitpack](https://jitpack.io/#TexTrueStudio/CrossPlatformCore).
 
 #### Common
 
