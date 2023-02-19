@@ -17,9 +17,9 @@ repositories {
 
 ### Only Fabric/Forge
 
-#### Fabric
-
 You need to add the following to `build.gradle`.
+
+#### Fabric
 
 ```groovy 
 dependencies {
