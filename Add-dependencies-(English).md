@@ -1,4 +1,4 @@
-# Implementation
+## Maven repository
 
 [CrossPlatformCore](https://github.com/TexTrueStudio/CrossPlatformCore) uses Jitpack as the Maven repository.
 
@@ -9,10 +9,11 @@ repositories {
      maven { url 'https://jitpack.io' }
 }
 ```
+## Add Dependencies
 
-## Only Fabric/Forge
+### Only Fabric/Forge
 
-### Fabric
+#### Fabric
 
 You need to add the following to `build.gradle`.
 
@@ -22,7 +23,7 @@ dependencies {
 }
 ```
 
-### Forge
+#### Forge
 
 ```groovy 
 dependencies {
@@ -30,7 +31,7 @@ dependencies {
 }
 ```
 
-## Multiplatform mod
+### Multiplatform mod
 
 If you are making a multi-platform mod, you need to add dependencies to the `build.gradle` of each `module`.
 
@@ -38,7 +39,7 @@ If you are making a multi-platform mod, you need to add dependencies to the `bui
 >
 > You can go to this mod [version tags](https://github.com/TexTrueStudio/CrossPlatformCore/tags) or [jitpack](https://jitpack.io/#TexTrueStudio/CrossPlatformCore).
 
-### Common
+#### Common
 
 ```groovy 
 dependencies {
@@ -46,7 +47,7 @@ dependencies {
 }
 ```
 
-### Fabric
+#### Fabric
 
 ```groovy 
 dependencies {
@@ -54,7 +55,7 @@ dependencies {
 }
 ```
 
-### Forge
+#### Forge
 
 ```groovy 
 dependencies {
